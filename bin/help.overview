@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+cat <<'EOF'
+clusteradm is the command-line tool for Open Cluster Management (OCM), a CNCF
+incubating project for multi-cluster Kubernetes management. It bootstraps the
+OCM hub control plane (clusteradm init), registers managed clusters
+(clusteradm join), and manages add-ons, cluster sets, and placements.
+
+This plugin installs prebuilt clusteradm binaries from GitHub releases.
+EOF

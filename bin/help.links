@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+cat <<'EOF'
+clusteradm:
+  https://github.com/open-cluster-management-io/clusteradm
+
+Open Cluster Management documentation:
+  https://open-cluster-management.io/docs/
+
+Release downloads:
+  https://github.com/open-cluster-management-io/clusteradm/releases
+EOF
