@@ -22,7 +22,7 @@
 Install the plugin:
 
 ```shell
-asdf plugin add clusteradm https://github.com/fnebiolo/asdf-clusteradm.git
+asdf plugin add clusteradm https://github.com/iconeb/asdf-clusteradm.git
 ```
 
 Install clusteradm:
